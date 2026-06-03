@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" name="Default"/>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:XXzBz/1Y2H1MHtjeJnT+aTuKnBEULzrOSXFs9Kqk" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Program Files (x86)/TOS_DI-8.0.1/studio/workspace/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="tJDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:NTVfCN7OZOfSRaS3Y67vEu9Eh6ff/1lK0Ua746QH" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_9Sku0BNZEfG1xtqaZ8xRKA" name="DataOperation"/>
+    <routinesParameter id="_9TSggBNZEfG1xtqaZ8xRKA" name="Mathematical"/>
+    <routinesParameter id="_9TZOMBNZEfG1xtqaZ8xRKA" name="Numeric"/>
+    <routinesParameter id="_9Tf74BNZEfG1xtqaZ8xRKA" name="Relational"/>
+    <routinesParameter id="_9TnQoBNZEfG1xtqaZ8xRKA" name="StringHandling"/>
+    <routinesParameter id="_9TswMBNZEfG1xtqaZ8xRKA" name="TalendDataGenerator"/>
+    <routinesParameter id="_9Ty20BNZEfG1xtqaZ8xRKA" name="TalendDate"/>
+    <routinesParameter id="_9T_rIBNZEfG1xtqaZ8xRKA" name="TalendStringUtil"/>
+    <routinesParameter id="_9T49cBNZEfG1xtqaZ8xRKA" name="TalendString"/>
+  </parameters>
+  <node componentName="tMSSqlConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DRIVER" value="MSSQL_PROP"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;localhost&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" value="MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;1433&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;SA_Amen&quot;"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;amen_user&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:bGZiOTNgrtTqZsTLIs1YGX+0BMBEeWRte79kmxzQDFcG4Kzq+DA="/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;;encrypt=true;trustServerCertificate=true&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" value="" show="false"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVE_DIR_AUTH" value="false"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SHARE_IDENTITY_SETTING" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tMSSqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="256" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_1" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DRIVER" value="MSSQL_PROP" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;1433&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DB_SCHEMA" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:pRgqZEMPn/wgYtHQIazMAAWMPcONfxCjFL96p/nT" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;SA_LISTE_OPERATION&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;select AUT_CARD_ACCP_ID_CODE_F042&#xD;&#xA;      ,AUT_CARD_ACCP_NAME_LOC_F043 from SA_LISTE_OPERATION&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime" show="false"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="id_MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVE_DIR_AUTH" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="AUT_CARD_ACCP_ID_CODE_F042"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="AUT_CARD_ACCP_NAME_LOC_F043"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_1">
+      <column comment="" key="false" length="-1" name="AUT_CARD_ACCP_ID_CODE_F042" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="AUT_CARD_ACCP_NAME_LOC_F043" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tUniqRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="384" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tUniqRow_1" show="false"/>
+    <elementParameter field="TABLE" name="UNIQUE_KEY">
+      <elementValue elementRef="SCHEMA_COLUMN" value="AUT_CARD_ACCP_ID_CODE_F042"/>
+      <elementValue elementRef="KEY_ATTRIBUTE" value="true"/>
+      <elementValue elementRef="CASE_SENSITIVE" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="AUT_CARD_ACCP_NAME_LOC_F043"/>
+      <elementValue elementRef="KEY_ATTRIBUTE" value="false"/>
+      <elementValue elementRef="CASE_SENSITIVE" value="false"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="ONLY_ONCE_EACH_DUPLICATED_KEY" value="false"/>
+    <elementParameter field="CHECK" name="IS_VIRTUAL_COMPONENT" value="false"/>
+    <elementParameter field="OPENED_LIST" name="BUFFER_SIZE" value="M" show="false"/>
+    <elementParameter field="DIRECTORY" name="TEMP_DIRECTORY" value="" show="false"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tUniqRow_1">
+      <column comment="" key="false" length="-1" name="AUT_CARD_ACCP_ID_CODE_F042" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="AUT_CARD_ACCP_NAME_LOC_F043" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="UNIQUE" name="UNIQUE">
+      <column comment="" key="false" length="-1" name="AUT_CARD_ACCP_ID_CODE_F042" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="AUT_CARD_ACCP_NAME_LOC_F043" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="DUPLICATE" name="DUPLICATE">
+      <column comment="" key="false" length="-1" name="AUT_CARD_ACCP_ID_CODE_F042" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="AUT_CARD_ACCP_NAME_LOC_F043" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tUnite" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="512" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tUnite_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tUnite_1">
+      <column comment="" key="false" length="-1" name="AUT_CARD_ACCP_ID_CODE_F042" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="AUT_CARD_ACCP_NAME_LOC_F043" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMSSqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="384" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_2" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DRIVER" value="MSSQL_PROP" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;1433&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DB_SCHEMA" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:Q0b30nbptJneimZllShXD7nDB9v3ga1SUF9EeXmc" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;SA_LISTE_OPERATION&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;select distinct AUT_CARD_ACCP_ID_CODE_F042, AUT_CARD_ACCP_NAME_LOC_F043 from SA_LISTE_OPERATION where [AUT_CARD_ACCP_ID_CODE_F042]= '0707036323'&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime" show="false"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="id_MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVE_DIR_AUTH" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="AUT_CARD_ACCP_ID_CODE_F042"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="AUT_CARD_ACCP_NAME_LOC_F043"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_2">
+      <column comment="" key="false" length="-1" name="AUT_CARD_ACCP_ID_CODE_F042" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="AUT_CARD_ACCP_NAME_LOC_F043" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="672" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1" show="false"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_IOMAkEn8EfGlDu56kHoeSw-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
+    <elementParameter field="TEXT" name="JACCARD" value="0" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="out1">
+      <column comment="" key="false" length="-1" name="code_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="nom_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_AB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_ATM" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_DAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_GAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_international" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="pays_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="region_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_recharge_ooredoo" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables sizeState="INTERMEDIATE" name="Var">
+        <mapperTableEntries name="nom_commercant" expression="row4.AUT_CARD_ACCP_NAME_LOC_F043 != null &#xD;&#xA;    ? row4.AUT_CARD_ACCP_NAME_LOC_F043.trim()&#xD;&#xA;        .substring(0, row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().length() - 3)&#xD;&#xA;        .trim().replaceAll(&quot;>$&quot;, &quot;&quot;)&#xD;&#xA;&#x9;&#x9;.trim() &#xD;&#xA;    : null&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;" type="id_String" nullable="true"/>
+      </varTables>
+      <outputTables sizeState="INTERMEDIATE" name="out1" columnNameFilter="">
+        <mapperTableEntries name="code_commercant" expression="row4.AUT_CARD_ACCP_ID_CODE_F042 " type="id_String" nullable="true"/>
+        <mapperTableEntries name="nom_commercant" expression="Var.nom_commercant " type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_AB" expression="(row4.AUT_CARD_ACCP_ID_CODE_F042 != null &#xD;&#xA; &amp;&amp; row4.AUT_CARD_ACCP_ID_CODE_F042.startsWith(&quot;07&quot;)) &#xD;&#xA;? 1 : 0&#xD;&#xA;" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_ATM" expression="(row4.AUT_CARD_ACCP_NAME_LOC_F043 != null &#xD;&#xA; &amp;&amp; row4.AUT_CARD_ACCP_NAME_LOC_F043.startsWith(&quot;ATM&quot;)) &#xD;&#xA;? 1 : 0&#xD;&#xA;" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_DAB" expression="(row4.AUT_CARD_ACCP_NAME_LOC_F043 != null &#xD;&#xA; &amp;&amp; row4.AUT_CARD_ACCP_NAME_LOC_F043.startsWith(&quot;DAB&quot;)) &#xD;&#xA;? 1 : 0&#xD;&#xA;" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_GAB" expression="(row4.AUT_CARD_ACCP_NAME_LOC_F043 != null &#xD;&#xA; &amp;&amp; row4.AUT_CARD_ACCP_NAME_LOC_F043.startsWith(&quot;GAB&quot;)) &#xD;&#xA;? 1 : 0&#xD;&#xA;" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_international" expression="row4.AUT_CARD_ACCP_NAME_LOC_F043 != null &#xD;&#xA;    ? (&#xD;&#xA;        row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().endsWith(&quot;TN&quot;) || row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().endsWith(&quot;TUN&quot;) &#xD;&#xA;        ? 0&#xD;&#xA;        : 1&#xD;&#xA;      )&#xD;&#xA;    : null&#xD;&#xA;" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="pays_commercant" expression="row4.AUT_CARD_ACCP_NAME_LOC_F043 != null &#xD;&#xA;    ? (&#xD;&#xA;        row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().endsWith(&quot;TN&quot;) || row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().endsWith(&quot;TUN&quot;) &#xD;&#xA;        ? &quot;TUN&quot;&#xD;&#xA;        : row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().substring(row4.AUT_CARD_ACCP_NAME_LOC_F043.trim().length() - 3)&#xD;&#xA;      )&#xD;&#xA;    : null&#xD;&#xA;" type="id_String" nullable="true"/>
+        <mapperTableEntries name="region_commercant" expression="Var.nom_commercant != null &#xD;&#xA;    ? (&#xD;&#xA;       Var.nom_commercant.trim().lastIndexOf(&quot;>&quot;) >= 0&#xD;&#xA;            ? Var.nom_commercant.trim()&#xD;&#xA;                .substring(Var.nom_commercant.trim().lastIndexOf(&quot;>&quot;) + 1)&#xD;&#xA;                .trim()&#xD;&#xA;            : (&#xD;&#xA;               Var.nom_commercant.trim().lastIndexOf(&quot;  &quot;) >= 0&#xD;&#xA;                    ? Var.nom_commercant.trim()&#xD;&#xA;                        .substring(Var.nom_commercant.trim().lastIndexOf(&quot;  &quot;) + 2)&#xD;&#xA;                        .trim()&#xD;&#xA;                    : Var.nom_commercant.trim()&#xD;&#xA;              )&#xD;&#xA;      )&#xD;&#xA;    : null&#xD;&#xA;" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_recharge_ooredoo" expression="row4.AUT_CARD_ACCP_ID_CODE_F042 != null &#xD;&#xA;    &amp;&amp; row4.AUT_CARD_ACCP_ID_CODE_F042.contains(&quot;0707036323&quot;)&#xD;&#xA;    ? &quot;1&quot; : &quot;0&quot;&#xD;&#xA;" type="id_String" nullable="true"/>
+      </outputTables>
+      <inputTables sizeState="INTERMEDIATE" name="row4" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+        <mapperTableEntries name="AUT_CARD_ACCP_ID_CODE_F042" type="id_String" nullable="true"/>
+        <mapperTableEntries name="AUT_CARD_ACCP_NAME_LOC_F043" type="id_String" nullable="true"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1184" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_1" show="false"/>
+    <elementParameter field="RADIO" name="BASIC_MODE" value="true"/>
+    <elementParameter field="RADIO" name="TABLE_PRINT" value="false"/>
+    <elementParameter field="RADIO" name="VERTICAL" value="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_LABEL" value="false" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;"/>
+    <elementParameter field="CHECK" name="PRINT_HEADER" value="true"/>
+    <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false"/>
+    <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false"/>
+    <elementParameter field="TABLE" name="LENGTHS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="code_commercant"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="nom_commercant"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_AB"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_ATM"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_DAB"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_GAB"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_international"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="pays_commercant"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="region_commercant"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_recharge_ooredoo"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="true"/>
+    <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tLogRow_1">
+      <column comment="" key="false" length="-1" name="code_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="nom_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="-1" name="is_AB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_ATM" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_DAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_GAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_international" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="pays_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="region_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_recharge_ooredoo" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMSSqlOutput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="1344" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBOutput_1" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CLOSED_LIST" name="DRIVER" value="MSSQL_PROP" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;1433&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DB_SCHEMA" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:MZXvOdVnjPuOJ6GGrWGx8KPkNUVmUREFcE0ZoTzH" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;dim_commercant&quot;"/>
+    <elementParameter field="CLOSED_LIST" name="TABLE_ACTION" value="TRUNCATE"/>
+    <elementParameter field="CHECK" name="IDENTITY_INSERT" value="false"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_ACTION" value="INSERT"/>
+    <elementParameter field="LABEL" name="NOTE" value="NOTE: batch size must be less than or equal to total number of parameter markers divided by number of columns" show="false"/>
+    <elementParameter field="CHECK" name="SPECIFY_IDENTITY_FIELD" value="false" show="false"/>
+    <elementParameter field="COLUMN_LIST" name="IDENTITY_FIELD" value="code_commercant" show="false"/>
+    <elementParameter field="TEXT" name="START_VALUE" value="1" show="false"/>
+    <elementParameter field="TEXT" name="STEP" value="1" show="false"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime" show="false"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="id_MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVE_DIR_AUTH" value="false" show="false"/>
+    <elementParameter field="CHECK" name="USE_ALTERNATE_SCHEMA" value="false"/>
+    <elementParameter field="TEXT" name="ALTERNATE_SCHEMA" value="&quot;&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000" show="false"/>
+    <elementParameter field="TABLE" name="ADD_COLS"/>
+    <elementParameter field="CHECK" name="USE_FIELD_OPTIONS" value="false"/>
+    <elementParameter field="TABLE" name="FIELD_OPTIONS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="code_commercant"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="nom_commercant"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_AB"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_ATM"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_DAB"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_GAB"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_international"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="pays_commercant"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="region_commercant"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="is_recharge_ooredoo"/>
+      <elementValue elementRef="UPDATE_KEY" value="false"/>
+      <elementValue elementRef="DELETE_KEY" value="false"/>
+      <elementValue elementRef="UPDATABLE" value="true"/>
+      <elementValue elementRef="INSERTABLE" value="true"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="IGNORE_DATE_OUTOF_RANGE" value="false"/>
+    <elementParameter field="CHECK" name="ENABLE_DEBUG_MODE" value="false"/>
+    <elementParameter field="CHECK" name="SUPPORT_NULL_WHERE" value="false"/>
+    <elementParameter field="CHECK" name="USE_BATCH_SIZE" value="true"/>
+    <elementParameter field="TEXT" name="BATCH_SIZE" value="10000"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBOutput_1">
+      <column comment="" key="false" length="-1" name="code_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="nom_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="-1" name="is_AB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_ATM" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_DAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_GAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_international" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="pays_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="region_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_recharge_ooredoo" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <metadata connector="REJECT" name="REJECT">
+      <column comment="" key="false" length="-1" name="code_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="nom_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="-1" name="is_AB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_ATM" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_DAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_GAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_international" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="pays_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="region_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_recharge_ooredoo" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="864" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_2" show="false"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_IOMAkEn8EfGlDu56kHoeSw-tMap_2-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
+    <elementParameter field="TEXT" name="JACCARD" value="0" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="out2">
+      <column comment="" key="false" length="-1" name="code_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="nom_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_AB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_ATM" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_DAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_GAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_international" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="pays_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="region_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_recharge_ooredoo" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties shellMaximized="true"/>
+      <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
+      <outputTables sizeState="INTERMEDIATE" name="out2">
+        <mapperTableEntries name="code_commercant" expression="out1.code_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="nom_commercant" expression="out1.nom_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_AB" expression="out1.is_AB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_ATM" expression="out1.is_ATM" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_DAB" expression="out1.is_DAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_GAB" expression="out1.is_GAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_international" expression="out1.is_international" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="pays_commercant" expression="out1.pays_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="region_commercant" expression="out1.region_commercant != null &#xD;&#xA;    ? (&#xD;&#xA; out1.is_international == 1&#xD;&#xA;            ? &quot;AUTRES&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;TUNIS &quot;) &#xD;&#xA;            ? &quot;TUNIS&quot; &#xD;&#xA;: out1.nom_commercant.contains(&quot;Tunis&quot;) &#xD;&#xA;            ? &quot;TUNIS&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;JERBA&quot;) &#xD;&#xA;                ? &quot;DJERBA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BEJA&quot;) &#xD;&#xA;                ? &quot;BEJA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;SOUSS&quot;) &#xD;&#xA;                ? &quot;SOUSSE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;SFAX&quot;) &#xD;&#xA;                ? &quot;SFAX&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;ETTAD&quot;) &#xD;&#xA;                ? &quot;TUNIS&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;GROMBA&quot;) &#xD;&#xA;                ? &quot;GROMBALIA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MANAR&quot;) &#xD;&#xA;                ? &quot;EL MANAR&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;ARIANA&quot;) &#xD;&#xA;                ? &quot;ARIANA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;HAMMAMET&quot;) &#xD;&#xA;                ? &quot;HAMMAMET&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;MOUROU&quot;) &#xD;&#xA;                ? &quot;MOUROUJ&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;SAKIET EDD&quot;) &#xD;&#xA;                ? &quot;SAKIET EDAYER&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MAHDIA&quot;) &#xD;&#xA;                ? &quot;MAHDIA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MIDOUN&quot;) &#xD;&#xA;                ? &quot;DJERBA&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;ZAGHOU&quot;) &#xD;&#xA;                ? &quot;ZAGHOUAN&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;NABEU&quot;) &#xD;&#xA;                ? &quot;NABEUL&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BIZER&quot;) &#xD;&#xA;                ? &quot;BIZERTE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MARSA&quot;) &#xD;&#xA;                ? &quot;LA MARSA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JERBA&quot;) &#xD;&#xA;                ? &quot;DJERBA&quot; &#xD;&#xA;: out1.nom_commercant.contains(&quot;kram&quot;) &#xD;&#xA;                ? &quot;LE KRAM&quot; &#xD;&#xA;: out1.nom_commercant.contains(&quot;KRAM&quot;) &#xD;&#xA;                ? &quot;LE KRAM&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MENZEL CHAKE&quot;) &#xD;&#xA;                ? &quot;MENZEL CHAKER&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MUUELLE&quot;) &#xD;&#xA;                ? &quot;MUTUELLE VILLE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MUTUELLE&quot;) &#xD;&#xA;                ? &quot;MUTUELLE VILLE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;SOUKRA&quot;) &#xD;&#xA;                ? &quot;LA SOUKRA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JENDOU&quot;) &#xD;&#xA;                ? &quot;JENDOUBA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;SIDI DAO&quot;) &#xD;&#xA;                ? &quot;LA MARSA&quot; : &#xD;&#xA;out1.nom_commercant.toUpperCase().contains(&quot;SIDI BOU S&quot;) &#xD;&#xA;                ? &quot;SIDI BOU SAID&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;CHARGUIA&quot;) &#xD;&#xA;                ? &quot;CHARGUIA&quot; &#xD;&#xA;:out1.nom_commercant.toUpperCase().contains(&quot;ENNA&quot;) &#xD;&#xA;                ? &quot;ENNASR&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MENZAH&quot;) &#xD;&#xA;                ? &quot;EL MENZAH&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;GABES&quot;) &#xD;&#xA;                ? &quot;GABES&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MEGRI&quot;) &#xD;&#xA;                ? &quot;MEGRINE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;ETAHRIR&quot;) &#xD;&#xA;                ? &quot;CITE ETTAHRIR&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;EL  MOUR&quot;) &#xD;&#xA;                ? &quot;MOUROUJ&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;HAMMAM S&quot;) &#xD;&#xA;                ? &quot;HAMMAM SOUSSE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JARDINS D EL&quot;) &#xD;&#xA;                ? &quot;JARDINS D'EL MENZAH&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JARDIN D EL M&quot;) &#xD;&#xA;                ? &quot;JARDINS D'EL MENZAH&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JARDINS  D'EL MENZAH&quot;) &#xD;&#xA;                ? &quot;JARDINS D'EL MENZAH&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JARDINS EL M&quot;) &#xD;&#xA;                ? &quot;JARDINS  D'EL MENZAH&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JARDIN DE CA&quot;) &#xD;&#xA;                ? &quot;JARDINS DE CARTHAGE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;JARDINS DE CA&quot;) &#xD;&#xA;                ? &quot;JARDINS DE CARTHAGE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BENI KHAL&quot;) &#xD;&#xA;                ? &quot;BENI KHALLED&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BERG&quot;) &#xD;&#xA;                ? &quot;LES BERGES DU LAC&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;LAC&quot;) &#xD;&#xA;                ? &quot;LES BERGES DU LAC&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;KEF&quot;) &#xD;&#xA;                ? &quot;LE KEF&quot;  &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;GAFSA&quot;) &#xD;&#xA;                ? &quot;GAFSA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;GOU&quot;) &#xD;&#xA;                ? &quot;LA GOULETTE&quot; &#xD;&#xA;: out1.nom_commercant.contains(&quot;manouba&quot;) &#xD;&#xA;                ? &quot;MANOUBA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MANNOUBA&quot;) &#xD;&#xA;                ? &quot;MANOUBA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MANOUBA&quot;) &#xD;&#xA;                ? &quot;MANOUBA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MEDENINE&quot;) &#xD;&#xA;                ? &quot;MEDNINE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MEGRINE&quot;) &#xD;&#xA;                ? &quot;MEGRINE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MENZEL BOU&quot;) &#xD;&#xA;                ? &quot;MENZEL BOUZELFA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;NIHLA&quot;) &#xD;&#xA;                ? &quot;MNIHLA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MOROUJ&quot;) &#xD;&#xA;                ? &quot;MOUROUJ&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;RAOUAD&quot;) &#xD;&#xA;                ? &quot;RAOUED&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;DEN&quot;) &#xD;&#xA;                ? &quot;DENDEN&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MONASTIR&quot;) &#xD;&#xA;                ? &quot;MONASTIR&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;SAKEN&quot;) &#xD;&#xA;                ? &quot;MSAKEN&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;NOUVELLE M&quot;) &#xD;&#xA;                ? &quot;NOUVELLE MEDINA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;CARTHAGE&quot;) &#xD;&#xA;                ? &quot;CARTHAGE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;LIF&quot;) &#xD;&#xA;                ? &quot;HAMMAM LIF&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;HOUMET&quot;) &#xD;&#xA;                ? &quot;HOUMET ESSOUK&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;GAMMART&quot;) &#xD;&#xA;                ? &quot;GAMMARTH&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BOUSAID&quot;) &#xD;&#xA;                ? &quot;SIDI BOU SAID&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;UTIQ&quot;) &#xD;&#xA;                ? &quot;UTIQUE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MONTFLEUR&quot;) &#xD;&#xA;                ? &quot;MONTFLEURY&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MENZEL JEM&quot;) &#xD;&#xA;                ? &quot;MENZEL JEMIL&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MENZEL TEM&quot;) &#xD;&#xA;                ? &quot;MENZEL TEMIM&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MEDJEZ&quot;) &#xD;&#xA;                ? &quot;MEDJEZ EL BEB&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MEJEZ&quot;) &#xD;&#xA;                ? &quot;MEDJEZ EL BEB&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;KSAR&quot;) &#xD;&#xA;                ? &quot;KSAR HELLAL&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;KAIROUAN&quot;) &#xD;&#xA;                ? &quot;KAIROUAN&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;DAR CHAA&quot;) &#xD;&#xA;                ? &quot;DAR CHAABANE&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;C U N&quot;) &#xD;&#xA;                ? &quot;CENTRE URBAIN NORD&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;URBAIN&quot;) &#xD;&#xA;                ? &quot;CENTRE URBAIN NORD&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;OUZI&quot;) &#xD;&#xA;                ? &quot;BORJ LOUZIR&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;CEDRI&quot;) &#xD;&#xA;                ? &quot;BORJ CEDRIA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;SEDRI&quot;) &#xD;&#xA;                ? &quot;BORJ CEDRIA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MHEL&quot;) &#xD;&#xA;                ? &quot;BOUMHEL&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BARDO&quot;) &#xD;&#xA;                ? &quot;BARDO&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;BEN AR&quot;) &#xD;&#xA;                ? &quot;BEN AROUS&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;KORBA&quot;) &#xD;&#xA;                ? &quot;KORBA&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;RADE&quot;) &#xD;&#xA;                ? &quot;RADES&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;FAH&quot;) &#xD;&#xA;                ? &quot;EL FAHS&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;AIN Z&quot;) &#xD;&#xA;                ? &quot;AIN ZAGHOUAN&quot; &#xD;&#xA;: out1.nom_commercant.toUpperCase().contains(&quot;MREZG&quot;) &#xD;&#xA;                ? &quot;MREZGA&quot; &#xD;&#xA;: out1.region_commercant.toUpperCase().contains(&quot;KORBOU&quot;) &#xD;&#xA;                    ? &quot;KORBOUS&quot; : &quot;AUTRES&quot;&#xD;&#xA;              &#xD;&#xA;      )&#xD;&#xA;    : &quot;AUTRES&quot;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_recharge_ooredoo" expression="out1.is_recharge_ooredoo " type="id_String" nullable="true"/>
+      </outputTables>
+      <inputTables sizeState="INTERMEDIATE" name="out1" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+        <mapperTableEntries name="code_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="nom_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_AB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_ATM" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_DAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_GAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_international" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="pays_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="region_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_recharge_ooredoo" type="id_String" nullable="true"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="1024" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_3" show="false"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_IOMAkEn8EfGlDu56kHoeSw-tMap_3-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
+    <elementParameter field="TEXT" name="JACCARD" value="0" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="out3">
+      <column comment="" key="false" length="-1" name="code_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="255" name="nom_commercant" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="255" usefulColumn="true"/>
+      <column comment="" defaultValue="" key="false" length="-1" name="is_AB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_ATM" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_DAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_GAB" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_international" nullable="true" pattern="" precision="-1" sourceType="" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="pays_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="region_commercant" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="is_recharge_ooredoo" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
+      <outputTables sizeState="INTERMEDIATE" name="out3">
+        <mapperTableEntries name="code_commercant" expression="out2.code_commercant " type="id_String" nullable="true"/>
+        <mapperTableEntries name="nom_commercant" expression="out2.nom_commercant != null&#xD;&#xA;    ? (&#xD;&#xA;        out2.nom_commercant.trim().lastIndexOf(&quot;>&quot;) >= 0&#xD;&#xA;            ? out2.nom_commercant.trim()&#xD;&#xA;                .substring(0, out2.nom_commercant.trim().lastIndexOf(&quot;>&quot;))&#xD;&#xA;                .trim()&#xD;&#xA;            : (&#xD;&#xA;                out2.nom_commercant.trim().lastIndexOf(&quot;  &quot;) >= 0&#xD;&#xA;                    ? out2.nom_commercant.trim()&#xD;&#xA;                        .substring(0, out2.nom_commercant.trim().lastIndexOf(&quot;  &quot;))&#xD;&#xA;                        .trim()&#xD;&#xA;                    : out2.nom_commercant.trim()&#xD;&#xA;              )&#xD;&#xA;      )&#xD;&#xA;    : null&#xD;&#xA;" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_AB" expression="out2.is_AB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_ATM" expression="out2.is_ATM" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_DAB" expression="out2.is_DAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_GAB" expression="out2.is_GAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_international" expression="out2.is_international" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="pays_commercant" expression="out2.pays_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="region_commercant" expression="out2.region_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_recharge_ooredoo" expression="out2.is_recharge_ooredoo " type="id_String" nullable="true"/>
+      </outputTables>
+      <inputTables sizeState="INTERMEDIATE" name="out2" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+        <mapperTableEntries name="code_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="nom_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_AB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_ATM" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_DAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_GAB" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="is_international" type="id_Integer" nullable="true"/>
+        <mapperTableEntries name="pays_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="region_commercant" type="id_String" nullable="true"/>
+        <mapperTableEntries name="is_recharge_ooredoo" type="id_String" nullable="true"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tMSSqlConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="352">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_2" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DRIVER" value="MSSQL_PROP"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;localhost&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" value="MSSQL" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;1433&quot;"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;DW_Amen&quot;"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;amen_user&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:yhg7KzXSJoLk9o3ss3ScUb4CosZtmwXIPhXdW/RXzDXwHki3Rmc="/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;;encrypt=true;trustServerCertificate=true&quot;"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" value="" show="false"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVE_DIR_AUTH" value="false"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="CHECK" name="SHARE_IDENTITY_SETTING" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tMSSqlCommit" componentVersion="0.102" offsetLabelX="2" offsetLabelY="-2" posX="1344" posY="352">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBCommit_1" show="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_2"/>
+    <elementParameter field="CHECK" name="CLOSE" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBCommit_1">
+      <column comment="" key="false" length="-1" name="c_ag" nullable="true" originalDbColumnName="c1" pattern="" precision="-1" sourceType="INT" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="c_bct" nullable="true" originalDbColumnName="c2" pattern="" precision="-1" sourceType="INT" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tDBInput_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk1" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tDBInput_1" offsetLabelX="0" offsetLabelY="0" source="tDBInput_1" target="tUniqRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
+  <connection connectorName="UNIQUE" label="row2" lineStyle="10" mergeOrder="1" metaname="UNIQUE" offsetLabelX="0" offsetLabelY="0" source="tUniqRow_1" target="tUnite_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row4" lineStyle="0" metaname="tUnite_1" offsetLabelX="0" offsetLabelY="0" source="tUnite_1" target="tMap_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row4" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row3" lineStyle="10" mergeOrder="2" metaname="tDBInput_2" offsetLabelX="0" offsetLabelY="0" source="tDBInput_2" target="tUnite_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row3" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="out1" lineStyle="0" metaname="out1" offsetLabelX="0" offsetLabelY="0" source="tMap_1" target="tMap_2">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="is_recharge_ooredoo"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="out1" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row5" lineStyle="0" metaname="tLogRow_1" offsetLabelX="0" offsetLabelY="0" source="tLogRow_1" target="tDBOutput_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row5" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBOutput_1" offsetLabelX="3" offsetLabelY="3" source="tDBOutput_1" target="tDBCommit_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk3" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="out2" lineStyle="0" metaname="out2" offsetLabelX="0" offsetLabelY="0" source="tMap_2" target="tMap_3">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="out2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="out3" lineStyle="0" metaname="out3" offsetLabelX="0" offsetLabelY="0" source="tMap_3" target="tLogRow_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="nom_commercant"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="is_recharge_ooredoo"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="out3" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBConnection_2" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_2" target="tDBConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_2" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBCommit_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>
